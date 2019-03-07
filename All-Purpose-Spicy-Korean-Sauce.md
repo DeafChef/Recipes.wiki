@@ -1,15 +1,17 @@
 <h1 align="center">All-Purpose Spicy Korean Wing Sauce</h1>
 
+# All-purpose Spicy Korean Sauce
+
 ## *Ingredients*
 
-- 1 tbsp Soy Sauce
-- 3 tbsp Mirrin
-- 2 tbsp Cider/Rice Vinegar
-- 1 tbsp Gochujang
-- 2 tbsp Brown Sugar
-- 2 tsp Sesame oil
-- 1 tsp Ginger - grated/minced
-- 1 tsp Garlic - grated/minced
+- 1 tbsp / 15 ml Soy Sauce
+- 3 tbsp / 44 ml Mirin
+- 2 tbsp / 30 ml Cider/Rice Vinegar
+- 1 tbsp / 15 ml Gochujang
+- 2 tbsp / 30 ml Brown Sugar
+- 2 tsp / 10 ml Sesame oil
+- 1 tsp / 5 ml Ginger - grated/minced
+- 1 tsp / 5 ml Garlic - grated/minced
 
 ### Directions
 
@@ -27,10 +29,10 @@ Combine all ingredients in pan, bring to a boil then simmer until thickened, abo
 - 3 Gochujang
 - 6 Brown Sugar
 - 6 Vinegar
-- 9 Mirrin
+- 9 Mirin
 
 ### Subsitutions
-You can replace Mirrin with Sake, just add a tablespoon of sugar.  
+You can replace Mirin with Sake, just add a tablespoon of sugar.  
 You can replace Gochujang with chili paste of choice.  
 White sugar can be used in place of brown sugar with little difference in flavor.
 
